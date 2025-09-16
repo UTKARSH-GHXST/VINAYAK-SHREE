@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vinayak Shree Official</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: arial;
+      color: #3a3d3d;
+      background-color: rgb(10, 10, 10);
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      color: rgb(255, 255, 255);
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #ffffff;
+    }
+
+    /* Product cards */
+    .Products {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin: 40px 0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 0 15px rgba(0, 255, 247, 0.5);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(0, 255, 247, 0.8);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+    .card video {
+      width: fit-content;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #00fff7;
+      font-size: 1.5em;
+    }
+
+    .card p {
+      color: #ff00ff;
+      font-size: 1em;
+    }
+
+    /* ======================
+       LIVE BACKGROUND / VIDEO SECTION
+       ====================== */
+    .hero {
+      position: relative;
+      height: 300px; /* adjust as needed */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      margin-bottom: 40px;
+    }
+
+    /* VIDEO BACKGROUND */
+    .hero video {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1; /* behind the text */
+    }
+
+    .hero h1 {
+      position: relative;
+      font-size: 4em;
+      color: rgb(217, 255, 0);
+      
+    }
+
+    /* Button style (optional) */
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      background: #00fff7;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #ff00ff;
+      color: white;
+      box-shadow: 0 0 25px rgba(255, 0, 255, 0.9);
+    }
+
+  </style>
+</head>
+
+<body>
+  <!-- Hero section: just add a video inside the div below -->
+  <div class="hero">
+    <video autoplay muted loop>
+      <source src="https://motionbgs.com/media/8216/japanese-garden-rain.960x540.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+    <h1>WELCOME TO VINAYAK SHREE</h1>
+  </div>
+
+  <h2>Our Products</h2>
+  <p>Male clothes, shirts, T-shirts, kurtas and MORE!</p>
+  <p>Explore the future of innovation and clothing with us.</p>
+  
+  <div class="Products">
+    <div class="card">
+      <img src="" alt="Men's pollycotton T-shirts">
+      <h3>Men's pollycotton T-shirts</h3>
+      <p> Crafted from premium polycotton, this product stands out in the collection.</p>
+    </div>
+
+    <div class="card">
+      <video autoplay muted loop>
+        <source src="https://www.bmw.com/en/freude/how-bmw-shaped-the-sports-sedan.html" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <h3>Yellow Men Kurtas</h3>
+      <p>This premium yellow kurta with white churidar pants exudes festive sophistication an<d modern elegance.</p>
+    </div>
+
+  </div>
+
+<footer>
+  <h2> CONTACT US </h2>
+  <p> 📌 vinayak shree, mahavir sthan, siliguri, W.B., india</p>
+  <p> email :- [email adress]</p>
+  <p>
+    <a href="https://instagram.com/" target="_blank">Instagram</a>
+    <a href="https://facebook.com/" target="_blank">Facebook</a>
+    <a href="https://youtube.com/" target="_blank">Youtube</a>
+  </p>
+</footer>
+
+</body>
+</html>
